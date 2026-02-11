@@ -7,7 +7,7 @@ interface FilterButtonsProps {
   activeTodosCount: number
 }
 
-const FilterButton = ({ activeTodosCount, currentFilter, onFilterChange }: FilterButtonsProps) => {
+const FilterButton = ({currentFilter, onFilterChange }: FilterButtonsProps) => {
 
   const filters: { label: string; value: FilterType }[] = [
     { label: 'Все', value: 'all' },
