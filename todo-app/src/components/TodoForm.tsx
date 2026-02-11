@@ -1,4 +1,4 @@
-import { useEffect, type ChangeEvent, type Dispatch, type FormEvent, type SetStateAction, type SubmitEvent } from "react"
+import { useEffect, type ChangeEvent, type Dispatch, type FormEvent, type SetStateAction} from "react"
 import type { ITodo } from "../App"
 
 export type TCategory = "all" | "completed" | "active"

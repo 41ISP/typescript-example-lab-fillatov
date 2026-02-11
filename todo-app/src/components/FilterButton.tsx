@@ -30,9 +30,7 @@ const FilterButton = ({ activeTodosCount, currentFilter, onFilterChange }: Filte
           </button>
         ))}
       </div>
-      <div className="active-count">
-        Активных задач: {activeTodosCount}
-      </div>
+     
     </div>
   );
 };
